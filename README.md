@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>The Octoply website</strong><br>
-  We turn things of little value into something useful.
+  We work on floating systems and personalised learning.
 </p>
 
 ---
