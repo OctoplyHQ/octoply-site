@@ -761,6 +761,16 @@ a.subproject:hover i { transform: translateX(4px); }
   .card:hover .card-visual .card-phone { transform: none; }
 }
 
+/* Question lists on project pages */
+.questions { list-style: none; margin: 0 0 1.4em; padding: 0; display: grid; gap: 16px; }
+.questions li { border-left: 3px solid var(--accent); padding: 2px 0 2px 18px; }
+.questions strong { display: block; font-size: clamp(1.05rem, 1.6vw, 1.2rem); line-height: 1.35; color: var(--ink); }
+.questions span { display: block; margin-top: .25em; color: var(--ink-soft); }
+
+/* Robin's Hood logo */
+.rh-logo { display: block; width: auto; height: clamp(40px, 6vw, 64px); max-width: 100%; }
+.card-logo { display: block; width: auto; height: 30px; max-width: 100%; margin: 4px 0 6px; }
+
 /* 14. Dark scheme ------------------------------------------------------------
    Follows the visitor's device setting. Hero, project headers, timeline and
    footer are already dark and keep their colours; light areas swap to deep
