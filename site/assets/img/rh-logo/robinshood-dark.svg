@@ -2,16 +2,7 @@
 <svg width="448px" height="91px" viewBox="0 0 448 91" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <title>Robin's Hood logo</title>
     <defs>
-        <style>
-            #Text {
-                fill: #212121;
-            }
-            @media (prefers-color-scheme: dark) {
-                #Text {
-                    fill: #F5F4F2;
-                }
-            }
-        </style>
+        <style>#Text { fill: #F5F4F2; }</style>
     </defs>
     <g id="single line logo" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
         <g id="Logo" transform="translate(-20.500000, -5.000000)">
