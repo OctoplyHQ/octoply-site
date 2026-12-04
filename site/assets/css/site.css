@@ -333,7 +333,7 @@ p  { margin: 0 0 1em; }
 /* A company logo sits on the right of its step, level with the heading. */
 .tl-body.has-logo { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; align-items: start; max-width: 660px; }
 .tl-body.has-logo > :not(.tl-logo) { grid-column: 1; }
-.tl-logo { grid-column: 2; grid-row: 1 / span 2; display: flex; align-items: center; justify-content: center; width: 112px; height: 60px; padding: 8px 10px; background: #efeae0; border-radius: 10px; }
+.tl-logo { grid-column: 2; grid-row: 1 / span 2; display: flex; align-items: center; justify-content: center; width: 112px; height: 60px; padding: 8px 10px; }
 .tl-logo img { max-width: 100%; max-height: 100%; width: auto; height: auto; }
 
 /* 9. Project pages -------------------------------------------------------- */
@@ -805,6 +805,8 @@ a.subproject:hover i { transform: translateX(4px); }
      a quiet border and in the pill. */
   .spinout { background: var(--surface); border-color: #4a3a17; }
   .venue { background: #0f1b1a; border-color: #2c3b38; }
+  /* White versions of the venue logos sit straight on the dark tile. */
+  .venue-logo { background: transparent; }
   .btn:not(.btn-light):not(.btn-ghost-light) { background: #0e7a76; }
   .btn:not(.btn-light):not(.btn-ghost-light):hover { background: #12918c; }
   .section-dark, .project-hero { background: #0f3634; }
