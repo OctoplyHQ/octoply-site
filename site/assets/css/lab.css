@@ -1,7 +1,8 @@
 /* Rainworth Living Lab (/lab). Section styling from the draft, scoped to
    main.lab so it cannot affect the rest of the site. The site's header,
-   footer, fonts and .wrap are used as they are. The lab content keeps its
-   own light, paper-like palette in both light and dark mode. */
+   footer, fonts and .wrap are used as they are. Dark scheme colours are
+   derived from the light ones by build_lab.py; illustrations keep their own
+   light backgrounds. */
 .lab{--ink: #19352e; --deep: #143b31; --muted: #4b625b; --sage: #dfe9d8;
     --leaf: #86a57d; --paper: #f8f7f0; --white: #fffefa; --line: #d7dfd3;
     --water: #c7e2e2; --blue: #286f78; --ochre: #dba76c; --gold: #e8ca88;
@@ -233,12 +234,63 @@
 .lab h1.lab-title{font-size:clamp(2.25rem,4vw,3.65rem);letter-spacing:-0.035em;line-height:1.08;font-weight:400}
 .lab .crumb{padding-top:6px}
 .lab .questions{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.lab .questions li{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px;font-family:var(--font-display);font-size:1.3rem;line-height:1.35;color:var(--deep)}
+.lab .questions li{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px;font-family:var(--font);font-weight:600;font-size:1.15rem;line-height:1.4;letter-spacing:-0.01em;color:var(--deep)}
 .lab .link-grid.pages{grid-template-columns:repeat(3,minmax(0,1fr))}
 .lab .pager{margin-top:48px;border-top-color:var(--line)}
 .lab .pager a{color:var(--deep)}
 .lab .pager small{color:var(--muted)}
 .lab .lab-section.first{padding-top:36px}
+.lab .lab-hero h1{font-size:clamp(2.6rem,4.3vw,3.9rem);letter-spacing:-0.03em}
+@media(max-width:760px){.lab .lab-hero h1{font-size:clamp(2.3rem,8.5vw,3.2rem)}}
 @media(max-width:980px){.lab .link-grid.pages{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.lab .questions,.lab .link-grid.pages{grid-template-columns:1fr}.lab .pager{flex-direction:column}}
-@media print{.site-header,.nav-scrim,.lab .actions,.lab .pager,.site-footer .footer-grid{display:none}.lab{background:#fff}}
+.lab h1,.lab h2{line-height:1.14}
+.lab .lab-section-head h1{margin-bottom:19px}
+.lab .connection .lab-section-head{margin-bottom:29px}
+@media(max-width:500px){.lab .lab-section-head h1.lab-title{font-size:2.4rem}}
+@media print{.site-header,.nav-scrim,.lab .actions,.lab .pager,.site-footer .footer-grid{display:none}.lab{background:#fff}.site-footer{background:none;color:#444;padding:12px 0}.site-footer a{color:inherit}}
+
+@media (prefers-color-scheme: dark){
+.lab{color-scheme:dark;--ink:#e4eeed;--muted:#a7b9b7;--paper:#0c1615;--white:#122120;--line:#243634;--sage:#17282a;--water:#16302f;--deep:#cfe6d6}
+.lab .intro-band{background:#123229;color:#eef4ef}
+.lab .button.primary{background:#cfe6d6;border-color:#cfe6d6;color:#0c1615}
+.lab .button.secondary{border-color:#7fa394}
+.lab svg{filter:brightness(.9)}
+.lab .lab-kicker{color:#c0dacf}
+.lab figcaption{color:#bdc9c2}
+.lab .hero-note{color:#c1cfc7}
+.lab .source-node{border:1px solid #364935;background:#20261b}
+.lab .value-card.info{background:#1e2929;border:1px solid #334646}
+.lab .value-card.resource{background:#252a1e;border:1px solid #3b4532}
+.lab .value-card .label{color:#c1d6d3}
+.lab .value-card .examples{color:#c7dbd3;border-top:1px solid rgba(228,238,237,.13)}
+.lab .research-section{background:#21251b;border-top:1px solid #38402e;border-bottom:1px solid #38402e}
+.lab .theme{border:1px solid #374230}
+.lab .theme-art{background:#21281d}
+.lab .theme-copy .index{color:#bbcec1}
+.lab .theme-copy .question{color:#c6e1d4}
+.lab .step{background:#272d21;color:#c7ded1}
+.lab .method-illustration{background:#222b1f}
+.lab .connection{background:#1f2b27}
+.lab .connection-note{border-left:3px solid #506e61;background:#1a231c}
+.lab .connection-art{border:1px solid #344740;background:#19221d}
+.lab .work-card{border-top:2px solid #4b604a}
+.lab .invite{background:#25261b}
+.lab .status{border:1px solid #354838;background:#1f261c;color:#c2d6c9}
+.lab .value-card.people{background:#2b271f;border:1px solid #474134}
+.lab .flow-step .num{color:#bbc8c0}
+.lab .flow-art{background:#1f271d}
+.lab .eyebrow{color:#bbc7bf}
+.lab .quiet-note{background:#1e251b;border-left:3px solid #4d644e;color:#c6d7cf}
+.lab .dnra-box{background:#1b261e;border:1px solid #314435}
+.lab .dnra-route{background:#122120;border:1px solid #314434}
+.lab .learn-steps .flow-step{background:#1c1f16}
+.lab .project-link:hover{border-color:#4e6b5b;background:#122120}
+.lab .project-link .read{color:#c1e1d4}
+.lab .project-link.feature{background:#1b251b}
+.lab .feature .label{color:#bfd7ca}
+.lab .research-table th{background:#232b1f}
+.lab .research-section{background:#101e1c;border-color:#1d302d}
+.lab .connection{background:#0f201d}
+.lab .invite{background:#14211f}
+}
