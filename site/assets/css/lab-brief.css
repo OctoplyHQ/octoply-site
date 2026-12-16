@@ -353,10 +353,10 @@ a.node-ref:hover { text-decoration: underline; }
 .land-rail .stage-go, .land-values .stage-go { margin: 0; padding: 0; }
 .land-cap { margin: 10px 0 0; font-size: .78rem; color: var(--ink-soft); }
 
-.land-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 4px 4px 0; }
+.land-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 44px; padding: 4px 4px 0; }
 .land-read-k { font-size: .9rem; color: var(--ink-soft); }
-.land-read a { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent-soft); text-decoration-thickness: 1.5px; text-underline-offset: 5px; transition: color .2s var(--ease), text-decoration-color .2s var(--ease); }
-.land-read a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.land-read a { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 1.7vw, 1.6rem); line-height: 1.2; color: var(--ink); text-decoration: none; transition: color .2s var(--ease); }
+.land-read a:hover { color: var(--accent); }
 
 .land-more { padding-top: 64px; }
 .land-sec { max-width: 760px; padding-top: 56px; }
