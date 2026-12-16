@@ -338,6 +338,8 @@ a.node-ref:hover { text-decoration: underline; }
 .stage-t { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; line-height: 1.15; }
 .stage-d { font-size: .84rem; line-height: 1.4; color: var(--ink-soft); text-wrap: balance; }
 .stage-go { margin-top: auto; padding-top: 8px; font-size: .8rem; font-weight: 600; color: var(--accent); }
+/* Floating venues is the source, not a numbered step: keep its title level with the others. */
+.stage-water .stage-t { margin-top: calc(.95rem * var(--stage-n-lh, 1.5) + 2px); }
 .stage-go::before { content: "\2192\00a0"; }
 
 .land-under { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px 22px; margin: 10px 0 0 calc((100% - 5 * 22px) / 6 + 22px); }
@@ -395,6 +397,7 @@ a.node-ref:hover { text-decoration: underline; }
   .stage-i { grid-row: 1 / span 3; width: 26px; height: 26px; margin: 0; align-self: start; }
   .stage-n { grid-column: 2; }
   .stage-t { grid-column: 3; }
+  .stage-water .stage-t { grid-column: 2 / -1; margin-top: 0; }
   .stage-d, .stage-go { grid-column: 2 / -1; }
   .stage-go { padding-top: 4px; }
   .land-doors { grid-template-columns: 1fr; }
