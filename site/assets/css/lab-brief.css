@@ -247,7 +247,6 @@ a.node-ref:hover { text-decoration: underline; }
 /* Phone */
 @media (max-width: 640px) {
   .brief { --b-gap: 64px; }
-  .brief-bar-meta span:last-child { display: none; }
   .doc-title h1 br { display: none; }
     .sec-head { grid-template-columns: 1fr; gap: 6px; }
   .sec-head .n { font-size: .9rem; }
