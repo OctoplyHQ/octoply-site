@@ -840,3 +840,6 @@ a.subproject:hover i { transform: translateX(4px); }
 .job-advert .body li { margin-bottom: .55em; }
 .job-advert .body li::marker { color: var(--accent); }
 .job-apply .btn { margin-top: 0; }
+.job-more a { font-weight: 700; color: var(--accent); text-decoration: none; }
+.job-more a::after { content: " \2192"; }
+.job-more a:hover { text-decoration: underline; text-underline-offset: 4px; }
