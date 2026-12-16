@@ -27,6 +27,9 @@
   const dropLabelDefault = [...dropLabel.childNodes].map((n) => n.cloneNode(true));
   const certify = $('[name="certify"]');
   const roleBoxes = [...form.querySelectorAll('input[name="roles[]"]')];
+  // An advert page links here with ?role=<value> so that role arrives ticked.
+  const wanted = new URLSearchParams(location.search).get("role");
+  if (wanted) roleBoxes.forEach((c) => { if (c.value === wanted) c.checked = true; });
   const textFields = [...form.querySelectorAll('input[required]:not([type="checkbox"]):not([type="file"])')];
 
   /* Every check has a message element that is linked to its field(s), so
