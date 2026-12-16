@@ -26,13 +26,13 @@
   font-weight: 200 800;
   font-display: swap;
 }
-/* Headings: Manrope Regular with the logo's arched "o" (from the original
-   octoply.com font), trimmed to the same characters as Manrope above: 20 KB.
-   It only exists at regular weight, so headings using it are set at 400. */
+/* Headings: variable Manrope with the logo's arched "o" (from the original
+   octoply.com font), trimmed to the same characters as Manrope above: 21 KB.
+   Built by tools/build-octo-font.py, weights 200 to 800. */
 @font-face {
   font-family: "Manrope Octo";
-  src: url("../fonts/manrope-oct-latin.woff2") format("woff2");
-  font-weight: 400;
+  src: url("../fonts/manrope-octo-latin.woff2") format("woff2");
+  font-weight: 200 800;
   font-display: swap;
 }
 /* While Manrope loads, text is shown in Arial (or Roboto on Android) scaled to
