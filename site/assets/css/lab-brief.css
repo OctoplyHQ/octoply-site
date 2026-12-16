@@ -353,17 +353,10 @@ a.node-ref:hover { text-decoration: underline; }
 .land-rail .stage-go, .land-values .stage-go { margin: 0; padding: 0; }
 .land-cap { margin: 10px 0 0; font-size: .78rem; color: var(--ink-soft); }
 
-.land-doors { display: grid; grid-template-columns: 1fr 1fr .8fr; gap: 16px; }
-.door { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 12px 22px; border-radius: 18px; background: var(--b-plane-2); color: var(--ink); text-decoration: none; transition: background-color .2s var(--ease); }
-.door:hover { background: var(--b-plane); }
-.door-n { font-family: var(--font-display); font-weight: 500; font-size: 2.1rem; line-height: 1; color: var(--b-num); }
-.door-b { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
-.door-t { font-family: var(--font-display); font-weight: 600; font-size: 1.2rem; line-height: 1.2; }
-.door-s { font-size: .86rem; color: var(--ink-soft); line-height: 1.4; }
-.door-go { color: var(--accent); font-size: 1.3rem; transition: transform .2s var(--ease); }
-.door:hover .door-go { transform: translateX(4px); }
-.door-quiet { background: transparent; box-shadow: inset 0 0 0 1.5px var(--line); }
-.door-quiet:hover .door-go { transform: translateY(3px); }
+.land-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 32px; padding: 4px 4px 0; }
+.land-read-k { font-size: .9rem; color: var(--ink-soft); }
+.land-read a { font-family: var(--font-display); font-weight: 600; font-size: 1.12rem; color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent-soft); text-decoration-thickness: 1.5px; text-underline-offset: 5px; transition: color .2s var(--ease), text-decoration-color .2s var(--ease); }
+.land-read a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
 .land-more { padding-top: 64px; }
 .land-sec { max-width: 760px; padding-top: 56px; }
@@ -376,7 +369,7 @@ a.node-ref:hover { text-decoration: underline; }
 @media (prefers-color-scheme: dark) {
   .stage:hover, .stage:focus-visible, .land-rail:hover, .land-values:hover { box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .7); }
 }
-@media (prefers-reduced-motion: reduce) { .stage, .door-go { transition: none; } .stage:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .stage { transition: none; } .stage:hover { transform: none; } }
 
 @media (max-width: 1100px) {
   .land { min-height: 0; }
@@ -386,8 +379,6 @@ a.node-ref:hover { text-decoration: underline; }
   .land-flow li:nth-child(3n)::after { display: none; }
   .land-under { margin-left: 0; grid-template-columns: 1fr; }
   .land-rail, .land-values { grid-column: 1 / -1; }
-  .land-doors { grid-template-columns: 1fr 1fr; }
-  .door-quiet { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
   .land-map { margin: 0 -8px; padding: 16px 14px 12px; border-radius: 18px; }
@@ -400,14 +391,13 @@ a.node-ref:hover { text-decoration: underline; }
   .stage-water .stage-t { grid-column: 2 / -1; margin-top: 0; }
   .stage-d, .stage-go { grid-column: 2 / -1; }
   .stage-go { padding-top: 4px; }
-  .land-doors { grid-template-columns: 1fr; }
+  .land-read { flex-direction: column; gap: 10px; }
   .land-rail, .land-values { flex-direction: column; align-items: flex-start; gap: 6px; padding: 12px 14px; }
   .vals-row { flex-direction: column; gap: 2px; }
-  .door { padding: 16px 18px; }
   .land-more { padding-top: 48px; }
 }
 @media print {
   .land { min-height: 0; }
-  .land-doors { display: none; }
+  .land-read { display: none; }
   .land-map, .stage { -webkit-print-color-adjust: exact; print-color-adjust: exact; break-inside: avoid; }
 }
