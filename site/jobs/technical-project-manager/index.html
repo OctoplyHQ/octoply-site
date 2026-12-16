@@ -67,15 +67,11 @@
     <div class="row job-apply" id="apply-row"><h2>Apply</h2><div class="body"><form class="apply" id="apply" name="application" method="POST" action="/thanks/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="website" data-apply>
       <input type="hidden" name="form-name" value="application">
       <p class="hp"><label>Leave this empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+      <input type="hidden" name="roles[]" value="Technical Project Manager">
+      <p class="field-error" data-error="roles" hidden></p>
 
       <fieldset class="apply-step">
-        <legend><span class="step-n">1</span> Your role</legend>
-        <div class="roles roles-one"><div class="role"><label class="role-pick"><input type="checkbox" name="roles[]" value="Technical Project Manager" checked><span class="role-title">Technical Project Manager</span><span class="role-meta">Octoply Limited</span></label></div></div>
-        <p class="field-error" data-error="roles"></p>
-      </fieldset>
-
-      <fieldset class="apply-step">
-        <legend><span class="step-n">2</span> About you</legend>
+        <legend><span class="step-n">1</span> About you</legend>
         <div class="two">
           <label>First name <input name="first_name" autocomplete="given-name" required></label>
           <label>Surname <input name="surname" autocomplete="family-name" required></label>
@@ -87,7 +83,7 @@
       </fieldset>
 
       <fieldset class="apply-step">
-        <legend><span class="step-n">3</span> Your CV</legend>
+        <legend><span class="step-n">2</span> Your CV</legend>
         <label class="drop" data-drop>
           <input type="file" name="cv" accept=".pdf,.doc,.docx,.odt,.rtf,.txt" required>
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0l-4 4m4-4l4 4M5 16v3a1 1 0 001 1h12a1 1 0 001-1v-3"/></svg>
@@ -153,6 +149,6 @@
 </footer>
 <script src="../../assets/js/site.js?v=fa64f59d" defer></script>
 
-<script src="../../assets/js/apply.js?v=5effae1d" defer></script>
+<script src="../../assets/js/apply.js?v=fd1e46e5" defer></script>
 </body>
 </html>

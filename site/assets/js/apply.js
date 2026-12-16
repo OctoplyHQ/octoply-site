@@ -69,7 +69,7 @@
     phone: "Please enter a phone number.",
   };
   const checkRoles = addCheck("roles", roleBoxes, () =>
-    roleBoxes.some((c) => c.checked) ? "" : "Choose at least one role.");
+    roleBoxes.some((c) => c.checked || c.type === "hidden") ? "" : "Choose at least one role.");
   textFields.forEach((input) => {
     const run = addCheck(input.name, [input], () =>
       input.checkValidity() ? "" : (MESSAGES[input.name] || "Please fill this in."));
