@@ -115,8 +115,9 @@ a.node-ref:hover { text-decoration: underline; }
 .docset-row:hover .docset-go { transform: translateX(4px); }
 
 .doc-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
-.brief .btn-quiet { background: transparent; color: var(--accent); border-color: transparent; box-shadow: inset 0 0 0 1.5px var(--tint-line); }
-.brief .btn-quiet:hover { background: var(--tint); color: var(--accent-strong); }
+/* Outlined secondary button. .btn.btn-quiet outranks site.css's dark-mode rule that fills every .btn. */
+.brief .btn.btn-quiet { background: transparent; color: var(--ink); border-color: transparent; box-shadow: inset 0 0 0 1.5px var(--accent); }
+.brief .btn.btn-quiet:hover { background: var(--tint); color: var(--ink); }
 
 /* Status and limits */
 .limits { margin: var(--b-gap) 0 0 64px; background: var(--amber-tint); border-radius: 16px; padding: 22px 26px; }
