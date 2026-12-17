@@ -49,6 +49,16 @@
   to   = "/#jobs"
   status = 301
 
+# The Sound page moved from /mv-sound/ on 17 December 2026.
+[[redirects]]
+  from = "/mv-sound/*"
+  to   = "/sound/"
+  status = 301
+[[redirects]]
+  from = "/mv-sound"
+  to   = "/sound/"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]
