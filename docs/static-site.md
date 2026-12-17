@@ -20,6 +20,7 @@ site/
   assets/js/apply.js               job application form (homepage only)
   assets/img/                      photos (1000px and 2000px hero) and RH screenshots (webp)
   assets/fonts/manrope-latin.woff2 Manrope variable font (200–800), Western European characters only
+  assets/fonts/manrope-octo-latin.woff2  the same with the logo's arched "o", for headings (tools/build-octo-font.py)
 netlify.toml                       at the repo root: publishes site/, redirects, headers
 ```
 

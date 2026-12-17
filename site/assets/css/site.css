@@ -26,13 +26,13 @@
   font-weight: 200 800;
   font-display: swap;
 }
-/* Headings: Manrope Regular with the logo's arched "o" (from the original
-   octoply.com font), trimmed to the same characters as Manrope above: 20 KB.
-   It only exists at regular weight, so headings using it are set at 400. */
+/* Headings: variable Manrope with the logo's arched "o" (from the original
+   octoply.com font), trimmed to the same characters as Manrope above: 21 KB.
+   Built by tools/build-octo-font.py, weights 200 to 800. */
 @font-face {
   font-family: "Manrope Octo";
-  src: url("../fonts/manrope-oct-latin.woff2") format("woff2");
-  font-weight: 400;
+  src: url("../fonts/manrope-octo-latin.woff2") format("woff2");
+  font-weight: 200 800;
   font-display: swap;
 }
 /* While Manrope loads, text is shown in Arial (or Roboto on Android) scaled to
@@ -813,3 +813,33 @@ a.subproject:hover i { transform: translateX(4px); }
   .site-footer { background: #071211; }
 }
 
+
+/* Jobs: roles with a full advert page */
+.roles-group { grid-column: 1 / -1; margin: 10px 0 0; font-weight: 700; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.roles-group:first-child { margin-top: 0; }
+.roles-group span { font-weight: 500; font-size: .88rem; color: var(--ink-soft); }
+.role-advert { display: flex; flex-direction: column; background: var(--surface); }
+.role-advert .role-pick { padding-bottom: 6px; }
+.role-more { align-self: flex-start; margin: 0 16px 14px 48px; color: var(--accent); font-weight: 600; font-size: .88rem; text-decoration: none; }
+.role-more::after { content: " \2192"; transition: margin .2s; }
+.role-more:hover { text-decoration: underline; }
+.role-soon { background: transparent; border-style: dashed; }
+.role-soon:hover { border-color: var(--line); }
+.role-soon .role-pick { cursor: default; padding-bottom: 14px; }
+.role-dot { grid-row: span 2; width: 20px; height: 20px; margin-top: 2px; border-radius: 6px; border: 1.5px dashed var(--line); }
+
+.job-hero .wrap { grid-template-columns: minmax(0, 1fr); }
+.job-hero h1 { max-width: 22ch; }
+.job-facts { list-style: none; margin: 0 0 26px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 10px; max-width: 980px; }
+.job-facts li { padding: 6px 12px; border-radius: 999px; background: rgba(255, 255, 255, .1); color: rgba(255, 255, 255, .9); font-size: .9rem; line-height: 1.35; }
+.job-cta { margin: 0; }
+.job-intro { max-width: 760px; padding-bottom: clamp(24px, 3vw, 36px); }
+.job-intro p { font-size: 1.12rem; line-height: 1.65; }
+.job-intro p:first-child { margin-top: 0; }
+.job-advert .body ul { padding-left: 1.2em; }
+.job-advert .body li { margin-bottom: .55em; }
+.job-advert .body li::marker { color: var(--accent); }
+.job-apply .btn { margin-top: 0; }
+.job-more a { font-weight: 700; color: var(--accent); text-decoration: none; }
+.job-more a::after { content: " \2192"; }
+.job-more a:hover { text-decoration: underline; text-underline-offset: 4px; }
