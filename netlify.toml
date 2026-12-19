@@ -64,6 +64,13 @@
     Cross-Origin-Opener-Policy = "same-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 # CSS and JS links carry ?v=<content hash>, so they can be cached for a year.
+# Rainworth Living Lab: for project partners, reached only by direct link.
+# Keep it out of search engines (each page also has a robots meta tag).
+[[headers]]
+  for = "/lab/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
 [[headers]]
   for = "/assets/css/*"
   [headers.values]
