@@ -49,6 +49,12 @@
   to   = "/#jobs"
   status = 301
 
+# The FOR-NH page was folded into FLO-RA.
+[[redirects]]
+  from = "/projects/for-nh/*"
+  to   = "/projects/flo-ra/"
+  status = 301
+
 [[headers]]
   for = "/*"
   [headers.values]

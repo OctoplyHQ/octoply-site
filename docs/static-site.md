@@ -9,8 +9,7 @@ A news page and a CMS for news and other pages may be added later.
 ```
 site/
   index.html                       homepage
-  projects/for-nh/index.html       project pages (clean URLs: /projects/for-nh/)
-  projects/flo-ra/index.html
+  projects/flo-ra/index.html       project pages (clean URLs: /projects/flo-ra/)
   projects/robins-hood/index.html
   privacy/index.html               privacy notice (draft for Octoply to review)
   thanks/index.html                shown after a form is sent without JavaScript
