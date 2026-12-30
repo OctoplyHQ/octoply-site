@@ -49,7 +49,13 @@
   to   = "/#jobs"
   status = 301
 
-# The FOR-NH page was folded into FLO-RA.
+# The Sound page's old address.
+[[redirects]]
+  from = "/mv-sound/*"
+  to   = "/sound/"
+  status = 301
+
+# FOR-NH is explained on the FLO-RA page.
 [[redirects]]
   from = "/projects/for-nh/*"
   to   = "/projects/flo-ra/"

@@ -663,7 +663,7 @@ label .field-error { margin: 0; }
 .spinout-body { padding: 22px 26px; }
 .spinout-body h3 { font-size: 1.35rem; margin: 10px 0 .3em; }
 .spinout-body p { color: var(--amber-text); font-size: .96rem; }
-/* MV Sound strip under the Tamesis Dock panel. */
+/* Sound strip under the Tamesis Dock panel. */
 .vessel { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 16px; padding: 20px 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
 .vessel h3 { font-size: 1.35rem; margin: 0 0 .2em; }
 .vessel p { margin: 0; color: var(--ink-soft); font-size: .96rem; max-width: 60ch; }
@@ -812,4 +812,30 @@ a.subproject:hover i { transform: translateX(4px); }
   .section-dark, .project-hero { background: #0f3634; }
   .site-footer { background: #071211; }
 }
-
+/* FLO-RA and FOR-NH stay on one line. */
+.project-name { white-space: nowrap; }
+/* Diagram of FLO-RA with FOR-NH inside it: one drawing for wide screens, one
+   for phones. The same drawing is on the FLO-RA site, in that site's colours. */
+.vision {
+  --chart: #fbfcfb; --shoal: #cfe5e3; --drying: #c3d79d; --heat: #f2c36b; --coolth: #9ccde3;
+  --jacket: #e3f0f0; --mixed: #f5e2bd; --signal: #925400;
+  grid-column: 1 / -1;
+}
+.vision svg { display: block; width: 100%; height: auto; }
+.vision .vision-wide { display: none; }
+.art-water { mix-blend-mode: multiply; }
+.vision-name, .vision-note, .vision-unit { fill: var(--ink); font-weight: 600; }
+.vision-name { font-weight: 700; }
+.vision-now { fill: var(--signal); }
+.art-core { fill: var(--chart); font-weight: 700; }
+@media (min-width: 700px) {
+  .vision .vision-wide { display: block; }
+  .vision .vision-narrow { display: none; }
+}
+@media (prefers-color-scheme: dark) {
+  .vision {
+    --chart: #0c1615; --shoal: #1d4a4a; --drying: #7f9a55; --heat: #c9973d; --coolth: #4f93b0;
+    --jacket: #1c3a3a; --mixed: #6b5526; --signal: #f2a114;
+  }
+  .art-water { mix-blend-mode: normal; opacity: .55; }
+}
