@@ -402,14 +402,3 @@ a.node-ref:hover { text-decoration: underline; }
   .land-read { display: none; }
   .land-map, .stage { -webkit-print-color-adjust: exact; print-color-adjust: exact; break-inside: avoid; }
 }
-
-/* Headings on the lab pages: variable Manrope with the logo's arched "o"
-   (weights 200 to 800, built by tools/build-octo-font.py). Declared here under
-   its own name so the rest of the site keeps its regular-weight heading font. */
-@font-face {
-  font-family: "Manrope Octo Var";
-  src: url("../fonts/manrope-octo-latin.woff2") format("woff2");
-  font-weight: 200 800;
-  font-display: swap;
-}
-:root { --font-display: "Manrope Octo Var", "Manrope fallback", system-ui, -apple-system, "Segoe UI", sans-serif; }
