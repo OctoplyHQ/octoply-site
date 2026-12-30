@@ -663,7 +663,7 @@ label .field-error { margin: 0; }
 .spinout-body { padding: 22px 26px; }
 .spinout-body h3 { font-size: 1.35rem; margin: 10px 0 .3em; }
 .spinout-body p { color: var(--amber-text); font-size: .96rem; }
-/* MV Sound strip under the Tamesis Dock panel. */
+/* Sound strip under the Tamesis Dock panel. */
 .vessel { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 16px; padding: 20px 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); }
 .vessel h3 { font-size: 1.35rem; margin: 0 0 .2em; }
 .vessel p { margin: 0; color: var(--ink-soft); font-size: .96rem; max-width: 60ch; }
@@ -812,7 +812,70 @@ a.subproject:hover i { transform: translateX(4px); }
   .section-dark, .project-hero { background: #0f3634; }
   .site-footer { background: #071211; }
 }
+/* FLO-RA and FOR-NH stay on one line. */
+.project-name { white-space: nowrap; }
+/* Diagram of FLO-RA with FOR-NH inside it: one drawing for wide screens, one
+   for phones. The same drawing is on the FLO-RA site, in that site's colours. */
+.vision, .art {
+  --chart: #fbfcfb; --shoal: #cfe5e3; --drying: #c3d79d; --heat: #f2c36b; --coolth: #9ccde3;
+  --jacket: #e3f0f0; --mixed: #f5e2bd; --signal: #925400;
+}
+.vision { grid-column: 1 / -1; }
+.vision svg { display: block; width: 100%; height: auto; }
+.vision .vision-wide { display: none; }
+.art-water { mix-blend-mode: multiply; }
+.vision-name, .vision-note, .vision-unit { fill: var(--ink); font-weight: 600; }
+.vision-name { font-weight: 700; }
+.vision-now { fill: var(--signal); }
+.art-core { fill: var(--chart); font-weight: 700; }
+@media (min-width: 700px) {
+  .vision .vision-wide { display: block; }
+  .vision .vision-narrow { display: none; }
+}
+@media (prefers-color-scheme: dark) {
+  .vision, .art {
+    --chart: #0c1615; --shoal: #1d4a4a; --drying: #7f9a55; --heat: #c9973d; --coolth: #4f93b0;
+    --jacket: #1c3a3a; --mixed: #6b5526; --signal: #f2a114;
+  }
+  .art-water { mix-blend-mode: normal; opacity: .55; }
+}
 
+/* Homepage: interests, each with a small drawing in a porthole */
+.interests { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 88px); align-items: start; }
+.interests h2 { margin: 0; text-wrap: balance; }
+.interest-list { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(32px, 4vw, 52px); }
+.interest-list li { display: grid; grid-template-columns: clamp(92px, 11vw, 136px) minmax(0, 1fr); gap: clamp(20px, 3vw, 36px); align-items: center; }
+.interest-list h3, .sea-text h3 { font-size: clamp(1.25rem, 1.9vw, 1.5rem); margin: 0 0 .35em; }
+.interest-list p { margin: 0; color: var(--ink-soft); max-width: 48ch; }
+.porthole { display: block; width: 100%; height: auto; }
+
+/* Homepage: where we're heading. Things float on one waterline, and the words
+   sit in the water below. The water is drawn over the bottom of each scene. */
+.sea { --scene: 200px; --dip: 32px; padding-top: clamp(64px, 9vw, 112px); background: var(--tint); }
+.sea h2 { margin: 0 0 clamp(8px, 1.5vw, 20px); }
+.sea-items { list-style: none; margin: 0; padding: 0; }
+.sea-item { position: relative; padding-inline: var(--gutter); }
+.sea-item::before, .sea-items::before {
+  position: absolute; z-index: 1; inset: calc(var(--scene) - var(--dip)) 0 0;
+  background: url("../img/wave.svg") repeat-x 0 0 / 120px 16px, linear-gradient(#054949, #054949) 0 15px / 100% 100% no-repeat;
+}
+.sea-item::before { content: ""; }
+.sea-scene { display: block; width: auto; height: var(--scene); max-width: 100%; }
+.sea-text { position: relative; z-index: 2; padding: 28px 0 48px; color: #fff; }
+.sea-text h3 { color: #fff; }
+.sea-text p { margin: 0; color: rgba(255, 255, 255, .84); max-width: 42ch; }
+@media (max-width: 859px) {
+  .interests { grid-template-columns: minmax(0, 1fr); }
+  .sea-item + .sea-item { padding-top: 40px; }
+  .sea-item + .sea-item::before { top: calc(var(--scene) - var(--dip) + 40px); }
+}
+@media (min-width: 860px) {
+  .sea-items { position: relative; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 56px); padding-inline: max(var(--gutter), calc((100% - var(--wrap)) / 2 + var(--gutter))); }
+  .sea-items::before { content: ""; }
+  .sea-item { position: static; padding: 0; }
+  .sea-item::before { content: none; }
+  .sea-text { padding: 36px 0 clamp(64px, 8vw, 96px); }
+}
 
 /* Jobs: roles with a full advert page */
 .roles-group { grid-column: 1 / -1; margin: 10px 0 0; font-weight: 700; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
