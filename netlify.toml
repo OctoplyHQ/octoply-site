@@ -55,12 +55,6 @@
   to   = "/sound/"
   status = 301
 
-# FOR-NH is explained on the FLO-RA page.
-[[redirects]]
-  from = "/projects/for-nh/*"
-  to   = "/projects/flo-ra/"
-  status = 301
-
 [[headers]]
   for = "/*"
   [headers.values]
